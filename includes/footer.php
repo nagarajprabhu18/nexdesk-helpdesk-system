@@ -1,0 +1,2 @@
+</main><footer class="app-footer"><span>© <?= date('Y') ?> NexDesk Service Operations</span><span>Secure support, made simple</span></footer></section></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script><script src="<?= e(app_path('assets/js/app.js')) ?>"></script></body></html>

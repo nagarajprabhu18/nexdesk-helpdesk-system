@@ -1,0 +1,10 @@
+.env
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+/reports/generated/*
+!/reports/generated/.gitkeep
+/python/__pycache__/
+.DS_Store
+Thumbs.db
+__pycache__/
